@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body style="background-color:black; margin:0; height:100vh; overflow:hidden;" onclick="goFull()">
+  <div style="color:black;">.</div>
+  <script>
+    function goFull() {
+      var el = document.documentElement;
+      if (el.requestFullscreen) { el.requestFullscreen(); }
+      // ठीक 3 घंटे (10800000 ms) बाद Google पर जाएगा
+      setTimeout(function(){ 
+        window.location.href = "https://www.google.com"; 
+      }, 10800000); 
+    }
+  </script>
+</body>
+</html>
